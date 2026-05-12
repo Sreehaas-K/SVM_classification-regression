@@ -1,0 +1,32 @@
+##1. Why do we need SVM ?
+---> SVM is mainly used for 
+     1. complex data separartion
+     2. classification problem
+     3. binary classification
+     EX : spam vs not spam
+          cat vs dog
+          disease vs no disease
+
+=======================================================================================================
+
+##2. Problem with logistic regression ?
+---> logistic regression works well when data is linearly separable but what if
+      i. data is complex
+      ii. classes overlap
+      iii. decision boundary is not straight
+    This is where SVM becomes powerful
+
+HYPERPARAMETERS : these are the values which are not at all related to data or which are not learned from the data,
+                  these are not dependent on your data and only parameters depend on your data,
+                  these are inputs given to the data
+
+=======================================================================================================
+
+MATHEMATICAL INTUITION : Equation of hyperplane --> w.x + b = 0
+-----------------------                             w = weights
+                                                    x = input
+                                                    b = bias/intercept
+
+                                            Prediction rule : 
+                                                    if: w.x+b > 0 ----> class 1
+                                                    else: w.x+b <0 ---> class 0
